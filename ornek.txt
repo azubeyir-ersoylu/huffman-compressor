@@ -1,0 +1,9 @@
+Huffman kodlaması, 1952 yılında David A. Huffman tarafından geliştirilmiş kayıpsız bir veri sıkıştırma yöntemidir. Temel fikir çok basittir: metinde sık geçen karakterlere kısa, seyrek geçen karakterlere ise uzun bit dizileri vermek. Böylece toplam bit sayısı azalır ve dosya küçülür.
+
+Günlük hayattan bir örnek düşünelim. Türkçe bir metinde "a", "e", "i" ve boşluk karakteri çok sık görülür; "ğ", "j" veya "ö" ise daha seyrektir. Her karaktere sabit sekiz bit ayırmak yerine, sık olanlara iki ya da üç bit, nadir olanlara on bit verirsek ortalama uzunluk düşer. Bu işlem sırasında hiçbir bilgi kaybolmaz; açılan dosya orijinaliyle birebir aynıdır.
+
+Yöntemin güzelliği, ürettiği kodların "önek içermeyen" (prefix-free) olmasıdır. Hiçbir karakterin kodu, başka bir karakterin kodunun başlangıcı değildir. Bu sayede bitleri soldan sağa okurken nerede bir karakterin bittiğini ve diğerinin başladığını ayırt etmek için ek bir işarete gerek kalmaz.
+
+Elbette her dosya aynı oranda küçülmez. Karakter dağılımı dengesiz olan metinler iyi sıkışırken, zaten sıkıştırılmış dosyalar (ZIP, JPEG, MP3 gibi) neredeyse hiç küçülmez. Çok küçük dosyalarda ise başa eklenen frekans tablosu yüzünden çıktı, girdiden bile büyük olabilir.
+
+Şimdi bu dosyayı sıkıştırıp açarak sonucu kendi gözlerimizle görelim: çalışkan öğrenciler, ışıl ışıl güneşte, çiçekli bahçelerde şarkı söyleyip oyunlar oynadılar.
